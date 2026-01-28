@@ -9,6 +9,7 @@
 | **Gowtham Siva Kumar** | [gowtham-2oo5](https://github.com/gowtham-2oo5) |
 | **Satya Barghav Appari** | [satyabarghav](https://github.com/satyabarghav) |
 | **Sai Keerthi Posina** | [Keerthi-Posina](https://github.com/Keerthi-Posina) |
+| **Durga Sai Tej Thota** | [tejthota](https://github.com/tejthota) |
 
 ---
 
